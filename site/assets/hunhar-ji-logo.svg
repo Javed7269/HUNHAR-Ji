@@ -1,16 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="HUNHAR JI">
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102B5D"/><stop offset="1" stop-color="#07152F"/></linearGradient>
- <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#37D8F4"/><stop offset=".48" stop-color="#FFC45A"/><stop offset="1" stop-color="#FF7BAA"/></linearGradient>
- <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#42E5F4"/><stop offset=".55" stop-color="#76A7FF"/><stop offset="1" stop-color="#FFC45A"/></linearGradient>
- <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
-</defs>
-<circle cx="256" cy="256" r="244" fill="url(#bg)"/>
-<circle cx="256" cy="256" r="230" fill="none" stroke="url(#ring)" stroke-width="12"/>
-<circle cx="256" cy="256" r="208" fill="none" stroke="#D9E8FF" stroke-opacity=".3" stroke-width="2"/>
-<circle cx="256" cy="240" r="132" fill="#36D5F4" opacity=".13" filter="url(#shadow)"/>
-<path d="M142 328V150h57v62h114v-62h57v178h-57v-63H199v63z" fill="url(#mark)" stroke="#F7FBFF" stroke-width="8" stroke-linejoin="round"/>
-<path d="M104 357l61-61 20 20-61 61zM327 145l51-51 20 20-51 51z" fill="#fff"/>
-<path d="M120 382h272" stroke="#FFC45A" stroke-width="10" stroke-linecap="round"/>
-<path d="M256 390l11 22 24 3-18 17 4 24-21-12-21 12 4-24-18-17 24-3z" fill="#FFC45A"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 520"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#123D9D"/><stop offset=".34" stop-color="#4C2AA4"/><stop offset=".61" stop-color="#C51B7B"/><stop offset="1" stop-color="#E5A12B"/></linearGradient></defs><g fill="none" stroke-linecap="round"><path d="M90 230 C340 10 560 10 760 220 S1130 420 1320 180 M80 255 C330 35 570 35 770 245 S1120 445 1330 205 M80 280 C330 60 570 60 770 270 S1120 470 1330 230 M80 305 C330 85 570 85 770 295 S1120 495 1330 255" stroke="#4D94B9" stroke-opacity=".3" stroke-width="2"/></g><text x="700" y="315" text-anchor="middle" font-family="Georgia,serif" font-size="220" font-weight="bold" letter-spacing="-8" fill="url(#g)" stroke="#20183E" stroke-width="3" paint-order="stroke">Hunhar Ji</text><path d="M230 380 Q700 450 1170 380" fill="none" stroke="#D7A64C" stroke-width="3" opacity=".8"/></svg>

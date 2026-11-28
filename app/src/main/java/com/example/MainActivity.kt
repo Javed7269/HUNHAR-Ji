@@ -505,7 +505,7 @@ private fun HunarJiStartupScreen() {
             .fillMaxSize()
             .background(
                 Brush.verticalGradient(
-                    listOf(Color(0xFF07152F), Color(0xFF102B55), Color(0xFF08172F))
+                    listOf(Color(0xFFFFFFFF), Color(0xFFF4F6FA), Color(0xFFFFFFFF))
                 )
             ),
         contentAlignment = Alignment.Center
@@ -520,14 +520,14 @@ private fun HunarJiStartupScreen() {
             Image(
                 painter = painterResource(id = R.drawable.ic_hunharji_logo),
                 contentDescription = "HUNHAR JI logo",
-                modifier = Modifier.size(174.dp),
+                modifier = Modifier.size(190.dp),
                 contentScale = ContentScale.Fit
             )
-            Spacer(modifier = Modifier.height(18.dp))
+            Spacer(modifier = Modifier.height(14.dp))
             Text(
                 text = "HUNHAR JI",
                 style = MaterialTheme.typography.headlineLarge.copy(
-                    color = Color.White,
+                    brush = Brush.linearGradient(listOf(Color(0xFF1746B7), Color(0xFF8428A8), Color(0xFFD01C82), Color(0xFFE2A12B))),
                     fontWeight = FontWeight.ExtraBold,
                     letterSpacing = 2.6.sp
                 )
@@ -535,7 +535,7 @@ private fun HunarJiStartupScreen() {
             Spacer(modifier = Modifier.height(8.dp))
             Text(
                 text = "SHOP  •  BOOK  •  EARN  •  GROW",
-                color = Color(0xFFBBD0EF),
+                color = Color(0xFF53647D),
                 fontSize = 11.sp,
                 fontWeight = FontWeight.SemiBold,
                 letterSpacing = 1.3.sp
