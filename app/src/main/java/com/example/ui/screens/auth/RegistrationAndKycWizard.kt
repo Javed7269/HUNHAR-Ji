@@ -670,7 +670,7 @@ fun RegistrationAndKycWizard(
                             text = "Create Account",
                             style = MaterialTheme.typography.titleLarge.copy(
                                 fontWeight = FontWeight.Bold,
-                                color = TextPrimary
+                                color = MaterialTheme.colorScheme.onSurface
                             ),
                             modifier = Modifier.weight(1f),
                             textAlign = TextAlign.Center
@@ -711,7 +711,7 @@ fun RegistrationAndKycWizard(
                 .fillMaxSize()
                 .background(
                     Brush.verticalGradient(
-                        colors = listOf(Color(0xFFE0EDFF), Color(0xFFF5F9FF), Color.White)
+                        colors = listOf(MaterialTheme.colorScheme.primaryContainer, MaterialTheme.colorScheme.background, MaterialTheme.colorScheme.background)
                     )
                 )
                 .padding(innerPadding)
@@ -1080,7 +1080,7 @@ fun RegistrationAndKycWizard(
                                             Text(
                                                 "SMS verification will be enabled after the Admin configures a real SMS provider.",
                                                 style = MaterialTheme.typography.bodySmall,
-                                                color = TextSecondary
+                                                color = MaterialTheme.colorScheme.onSurfaceVariant
                                             )
                                         }
                                     }
@@ -1149,7 +1149,7 @@ fun RegistrationAndKycWizard(
                     horizontalArrangement = Arrangement.Center,
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    Text("Already have an account? ", style = MaterialTheme.typography.bodySmall, color = TextSecondary)
+                    Text("Already have an account? ", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     Text(
                         text = "Login",
                         style = MaterialTheme.typography.bodySmall.copy(color = BrandBlue, fontWeight = FontWeight.Bold),
@@ -1279,7 +1279,7 @@ private fun TermsCheckboxRow(
         Text(
             text = "I agree to the HUNHAR JI Terms & Conditions and Privacy Policy.",
             style = MaterialTheme.typography.bodySmall,
-            color = TextSecondary
+            color = MaterialTheme.colorScheme.onSurfaceVariant
         )
     }
 }
@@ -1313,10 +1313,10 @@ private fun RegistrationSuccessScreen(
                         Icon(Icons.Default.CheckCircle, contentDescription = "Success", tint = AccentGreen, modifier = Modifier.size(38.dp))
                     }
                 }
-                Text("Registration Submitted!", style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold), color = TextPrimary)
+                Text("Registration Submitted!", style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold), color = MaterialTheme.colorScheme.onSurface)
                 Surface(color = BrandBlueLight, shape = RoundedCornerShape(14.dp), modifier = Modifier.fillMaxWidth()) {
                     Column(modifier = Modifier.padding(14.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                        Text("Your Unique HUNHAR JI User ID", style = MaterialTheme.typography.labelSmall, color = TextSecondary)
+                        Text("Your Unique HUNHAR JI User ID", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         Spacer(Modifier.height(4.dp))
                         Text(
                             text = application.hunarUserId,
@@ -1337,7 +1337,7 @@ private fun RegistrationSuccessScreen(
                         "Your ${application.role} KYC application is queued for Admin verification. You can track real-time verification progress in your dashboard."
                     },
                     style = MaterialTheme.typography.bodySmall,
-                    color = TextSecondary,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
                     textAlign = TextAlign.Center
                 )
                 Button(
