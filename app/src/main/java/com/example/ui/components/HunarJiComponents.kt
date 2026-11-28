@@ -149,36 +149,21 @@ fun HunarJiBrandWordmark(
     modifier: Modifier = Modifier,
     subtitle: String? = null
 ) {
-    Row(
-        modifier = modifier,
-        verticalAlignment = Alignment.CenterVertically
-    ) {
+    Column(modifier = modifier, horizontalAlignment = Alignment.Start) {
         Image(
-            painter = painterResource(id = R.drawable.ic_hunharji_logo),
-            contentDescription = "HUNHAR JI logo",
-            modifier = Modifier.size(36.dp),
+            painter = painterResource(id = R.drawable.hunharji_wordmark),
+            contentDescription = "HUNHAR JI official horizontal logo",
+            modifier = Modifier.width(142.dp).height(42.dp),
             contentScale = ContentScale.Fit
         )
-        Spacer(Modifier.width(6.dp))
-        Column {
+        if (!subtitle.isNullOrBlank()) {
             Text(
-                text = "HUNHAR JI",
-                style = MaterialTheme.typography.titleMedium.copy(
-                    fontWeight = FontWeight.Black,
-                    color = MaterialTheme.colorScheme.onSurface,
-                    letterSpacing = 0.8.sp
-                ),
-                maxLines = 1
+                text = subtitle,
+                style = MaterialTheme.typography.labelSmall,
+                color = TextSecondary,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
             )
-            if (!subtitle.isNullOrBlank()) {
-                Text(
-                    text = subtitle,
-                    style = MaterialTheme.typography.labelSmall,
-                    color = TextSecondary,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis
-                )
-            }
         }
     }
 }
@@ -194,19 +179,10 @@ fun HunarJiCenteredLogoHeader(
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Image(
-            painter = painterResource(id = R.drawable.ic_hunharji_logo),
-            contentDescription = "HUNHAR JI logo",
-            modifier = Modifier.size(logoSize),
+            painter = painterResource(id = R.drawable.hunharji_wordmark),
+            contentDescription = "HUNHAR JI official horizontal logo",
+            modifier = Modifier.fillMaxWidth(0.78f).height(logoSize * 1.35f),
             contentScale = ContentScale.Fit
-        )
-        Spacer(Modifier.height(2.dp))
-        Text(
-            text = "HUNHAR JI",
-            style = MaterialTheme.typography.headlineSmall.copy(
-                fontWeight = FontWeight.Black,
-                color = MaterialTheme.colorScheme.onSurface,
-                letterSpacing = 1.2.sp
-            )
         )
         if (subtitle.isNotBlank()) {
             Spacer(Modifier.height(2.dp))

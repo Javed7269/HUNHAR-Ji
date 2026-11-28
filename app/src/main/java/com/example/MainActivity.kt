@@ -518,9 +518,9 @@ private fun HunarJiStartupScreen() {
             verticalArrangement = Arrangement.Center
         ) {
             Image(
-                painter = painterResource(id = R.drawable.ic_hunharji_logo),
-                contentDescription = "HUNHAR JI logo",
-                modifier = Modifier.size(190.dp),
+                painter = painterResource(id = R.drawable.hunharji_app_icon),
+                contentDescription = "HUNHAR JI official app icon",
+                modifier = Modifier.size(210.dp),
                 contentScale = ContentScale.Fit
             )
             Spacer(modifier = Modifier.height(14.dp))
