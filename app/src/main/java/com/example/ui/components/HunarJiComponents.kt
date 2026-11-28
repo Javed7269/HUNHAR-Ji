@@ -160,7 +160,7 @@ fun HunarJiBrandWordmark(
             Text(
                 text = subtitle,
                 style = MaterialTheme.typography.labelSmall,
-                color = TextSecondary,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis
             )
@@ -190,7 +190,7 @@ fun HunarJiCenteredLogoHeader(
                 text = subtitle,
                 style = MaterialTheme.typography.labelMedium.copy(
                     fontWeight = FontWeight.Bold,
-                    color = TextPrimary
+                    color = MaterialTheme.colorScheme.onSurface
                 )
             )
         }
@@ -484,7 +484,7 @@ fun AuthScreen(
             .fillMaxSize()
             .background(
                 Brush.verticalGradient(
-                    colors = listOf(Color(0xFFE0EDFF), Color(0xFFF5F9FF), Color.White)
+                    colors = listOf(MaterialTheme.colorScheme.primaryContainer, MaterialTheme.colorScheme.background, MaterialTheme.colorScheme.background)
                 )
             )
     ) {
@@ -567,12 +567,12 @@ fun AuthScreen(
                     Text(
                         text = "Welcome Back!",
                         style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
-                        color = TextPrimary
+                        color = MaterialTheme.colorScheme.onSurface
                     )
                     Text(
                         text = "Login to your account",
                         style = MaterialTheme.typography.bodySmall,
-                        color = TextSecondary
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                     Spacer(Modifier.height(14.dp))
 
@@ -640,7 +640,7 @@ fun AuthScreen(
                             checked = rememberMe,
                             onCheckedChange = { rememberMe = it }
                         )
-                        Text("Remember Me", style = MaterialTheme.typography.bodySmall, color = TextPrimary)
+                        Text("Remember Me", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurface)
                     }
 
                     if (errorMessage != null) {
@@ -707,7 +707,7 @@ fun AuthScreen(
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.Center
                     ) {
-                        Text("Don't have an account? ", style = MaterialTheme.typography.bodySmall, color = TextSecondary)
+                        Text("Don't have an account? ", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         Text(
                             text = "Register Now",
                             style = MaterialTheme.typography.bodySmall.copy(color = BrandBlue, fontWeight = FontWeight.Bold),
@@ -771,7 +771,7 @@ fun AuthScreen(
                         Text(
                             text = "Dedicated Admin Login • Verifies Firebase 'is_admin' custom claim",
                             style = MaterialTheme.typography.labelSmall,
-                            color = TextSecondary
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                     }
                     Icon(
@@ -974,7 +974,7 @@ private fun RoleMiniTag(icon: ImageVector, label: String) {
             }
         }
         Spacer(Modifier.height(4.dp))
-        Text(label, style = MaterialTheme.typography.labelSmall, color = TextSecondary)
+        Text(label, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
 }
 
@@ -1189,9 +1189,9 @@ fun EmptyStateCard(
                 }
             }
             Spacer(Modifier.height(12.dp))
-            Text(title, style = MaterialTheme.typography.titleMedium, color = TextPrimary)
+            Text(title, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurface)
             Spacer(Modifier.height(4.dp))
-            Text(subtitle, style = MaterialTheme.typography.bodySmall, color = TextSecondary, maxLines = 2, overflow = TextOverflow.Ellipsis)
+            Text(subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis)
             if (actionLabel != null && onAction != null) {
                 Spacer(Modifier.height(14.dp))
                 OutlinedButton(onClick = onAction, shape = RoundedCornerShape(12.dp)) {
